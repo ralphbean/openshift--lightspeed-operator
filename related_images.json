@@ -1,7 +1,7 @@
 [
   {
     "name": "lightspeed-service-api",
-    "image": "registry.redhat.io/openshift-lightspeed-tech-preview/lightspeed-service-api-rhel9@sha256:a1601788305b91ad5e85cbed9ce156c4484d5996191c15006cb738ef4c074019"
+    "image": "registry.redhat.io/openshift-lightspeed-tech-preview/lightspeed-service-api-rhel9@sha256:e09f4e74f3aaefae6517334f629dc1edf1806a41de3e327d0002fb7d3c4513cf"
   },
   {
     "name": "lightspeed-console-plugin",
